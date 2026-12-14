@@ -24,7 +24,7 @@ Cropfactor Studio was built for photographers who would rather be out shooting t
 * **EXIF Data Borders:** Automatically generate clean, gallery-style frames stamped with your camera model, lens, focal length, aperture, shutter speed, and ISO.
 
 ### Workflow & Management
-* **Photo Organization:** Fast, local library management to sort, tag, and cull your shoots without needing a cloud subscription.
+* **Photo Organization:** Fast, local library management to sort, tag, and cull your shoots without needing a cloud subscription. None of your original files are modified or lost.
 
 ---
 
