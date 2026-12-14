@@ -1,21 +1,12 @@
 # CropFactor-Studio
 Light photo Editor for Crop Sensor Cameras.
-# [App Name]
-
-**The Windows photo editor built from the ground up for crop-sensor photographers.**
-
-![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat-square&logo=windows)
-![Version](https://img.shields.io/badge/Release-v1.0.0-brightgreen?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
-
-> Replace this line with a hero screenshot or a before/after GIF showcasing AI Denoising or Film Simulations.
-> `![App Screenshot](assets/screenshot.png)`
 
 ---
 
-## Why [App Name]?
+## Why Cropfactor Studio?
 
-Crop-sensor cameras (APS-C and Micro Four Thirds) offer unbeatable portability and reach, but they come with unique challenges—especially in low light and high-ISO situations. **[App Name]** is tuned specifically to maximize the dynamic range, sharpness, and detail of smaller sensors without bloating your workflow.
+Cropfactor Studio was built for photographers who would rather be out shooting than sitting in front of an editor. I shoot OM-System and Fujifilm myself, and most of the time I just wanted to quickly denoise a photo or throw a clean EXIF border on it. Almost every tool out there for this either costs a fortune or locks you into a subscription. I wanted to make something free that anyone can pick up and use with minimal effort.
+
 
 ---
 
@@ -25,6 +16,7 @@ Crop-sensor cameras (APS-C and Micro Four Thirds) offer unbeatable portability a
 * **AI Denoising:** Clean up high-ISO grain from low-light shoots while preserving fine textures and natural detail.
 * **AI Upscaling:** Intelligently increase resolution for large prints or heavy crops without introducing plastic artifacts.
 * **AI Deblur:** Recover soft focus and minor motion blur from handheld shots.
+* All Ai Features can be run Locally so no internet needed.
 
 ### Creative & Specialized Editing
 * **Film Simulations:** Apply authentic, analog-inspired color profiles and tonal curves with a single click.
@@ -48,7 +40,7 @@ Crop-sensor cameras (APS-C and Micro Four Thirds) offer unbeatable portability a
 
 1. Go to the [Releases](../../releases) page.
 2. Download the latest `Setup.exe` (or portable `.zip`).
-3. Run the installer and launch **[App Name]**.
+3. Run the installer and launch **Cropfactor**.
 
 ---
 
@@ -63,7 +55,3 @@ Crop-sensor cameras (APS-C and Micro Four Thirds) offer unbeatable portability a
 ## Contributing & Feedback
 
 Found a bug or have a feature request? Open an [Issue](../../issues) or start a discussion. Pull requests are welcome!
-
-## License
-
-Distributed under the [MIT License](LICENSE). See `LICENSE` for more information.
