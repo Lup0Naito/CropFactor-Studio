@@ -53,5 +53,6 @@ Cropfactor Studio was built for photographers who would rather be out shooting t
 ---
 
 ## Contributing & Feedback
+Ive personally tested the program using my own Fujifilm X-E5, X-Pro 2, and OM System OM-3, All other supported brands (Lumix,Ricoh,Sony) have only been tested with raw files found on the internet. If you run into any issues with the app not picking up the EXIF data, please open a issue.
 
 Found a bug or have a feature request? Open an [Issue](../../issues) or start a discussion. Pull requests are welcome!
